@@ -84,7 +84,7 @@ export default function App() {
         <h2>About me</h2>
         <p className="lead">I am an Information Technology student interested in UI/UX Design. I enjoy identifying software issues, designing test cases, analyzing data, and exploring technology to create better digital experiences.</p>
         <div className="grid">
-          <div className="card pk"><h3>Education</h3><p>Generation of Technology<br />Diploma in Information Technology<br />August 2024 – 2027 (Expected)</p></div>
+          <div className="card pk"><h3>Education</h3><p>DEL Institute of Technology<br />Diploma in Information Technology<br />August 2024 – 2027 (Expected)</p></div>
           <div className="card lv"><h3>Personal info</h3><p>Based in Sidikalang, Sumatera Utara, Indonesia</p></div>
         </div>
         <a href="#home" className="btn back">↑ Kembali ke Home</a>
