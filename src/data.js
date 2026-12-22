@@ -4,7 +4,7 @@ export const CONFIG = {
   email: 'februwati13@gmail.com',
   whatsapp: '6282267879212',
   whatsappLabel: '0822-6787-9212',
-  cvUrl: 'https://drive.google.com/file/d/1VwW_vab_1JeJNm8vb1x2J1EYDFjk5YCb/view?usp=drive_link',        // link PDF CV (Google Drive / file di /public/cv.pdf -> './cv.pdf')
+  cvUrl: 'https://drive.google.com/file/d/1z2lH9aTMSettyLk47ASPh_IDLsKcmwAM/view?usp=sharing',        // link PDF CV (Google Drive / file di /public/cv.pdf -> './cv.pdf')
   linkedin: 'https://www.linkedin.com/in/februwatisilalahi/',     // https://www.linkedin.com/in/...
   github: 'https://github.com/Februuuuuu',       // https://github.com/...
   figma: 'https://www.figma.com/design/QQltCZZLYH2HPFPFrKI3fU',
